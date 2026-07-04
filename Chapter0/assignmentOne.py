@@ -1,0 +1,1 @@
+print(("Dattatray Nikam" + "\n") * 10)
